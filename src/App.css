@@ -1,0 +1,299 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #3d1a1a 0%, #5c2e2e 50%, #3d1a1a 100%);
+    min-height: 100vh;
+    color: #f5f5f5;
+}
+
+.App {
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    padding: 24px 16px;
+    background: rgba(92, 46, 46, 0.6);
+    border-radius: 15px;
+    margin-bottom: 24px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(139, 0, 0, 0.2);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.header .subtitle {
+    font-size: 1.2rem;
+    color: #b8860b;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Container Styles */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+/* Category Styles */
+.category {
+    background: rgba(92, 46, 46, 0.7);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(139, 0, 0, 0.3);
+}
+
+.category-title {
+    font-size: 1.8rem;
+    color: #d4af37;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Item Grid */
+.items-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Item Styles */
+.inventory-item {
+    background: rgba(61, 26, 26, 0.8);
+    border-radius: 8px;
+    padding: 10px 12px;
+    border: 1px solid rgba(139, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.inventory-item:hover {
+    border-color: rgba(139, 0, 0, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(139, 0, 0, 0.3);
+}
+
+.item-name {
+    font-size: 1rem;
+    color: #f5f5f5;
+    font-weight: 500;
+    flex: 1;
+}
+
+/* Quantity Toggle */
+.quantity-selector {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.quantity-btn {
+    min-width: 35px;
+    height: 35px;
+    border: 2px solid rgba(139, 0, 0, 0.4);
+    background: rgba(92, 46, 46, 0.6);
+    color: #f5f5f5;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.quantity-btn:hover {
+    border-color: #8b0000;
+    background: rgba(139, 0, 0, 0.2);
+}
+
+.quantity-btn.active {
+    background: linear-gradient(135deg, #8b0000 0%, #a52a2a 100%);
+    border-color: #8b0000;
+    box-shadow: 0 2px 8px rgba(139, 0, 0, 0.4);
+}
+
+/* Button Styles */
+.btn {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #8b0000 0%, #a52a2a 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 0, 0, 0.6);
+}
+
+.btn-secondary {
+    background: rgba(212, 175, 55, 0.2);
+    color: #d4af37;
+    border: 2px solid rgba(212, 175, 55, 0.4);
+}
+
+.btn-secondary:hover {
+    background: rgba(212, 175, 55, 0.3);
+    border-color: #d4af37;
+}
+
+.btn-reset {
+    background: rgba(220, 20, 60, 0.2);
+    color: #dc143c;
+    border: 2px solid rgba(220, 20, 60, 0.4);
+}
+
+.btn-reset:hover {
+    background: rgba(220, 20, 60, 0.3);
+    border-color: #dc143c;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+/* Checklist Styles */
+.checklist-item {
+    background: rgba(61, 26, 26, 0.8);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 2px solid rgba(139, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+}
+
+.checklist-item:hover {
+    border-color: rgba(139, 0, 0, 0.6);
+}
+
+.checklist-item.checked {
+    opacity: 0.6;
+    background: rgba(61, 26, 26, 0.5);
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+.checklist-item-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.checklist-item input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    accent-color: #8b0000;
+}
+
+.checklist-item-name {
+    font-size: 1.1rem;
+    color: #f5f5f5;
+    font-weight: 500;
+}
+
+.checklist-item-quantity {
+    font-size: 0.9rem;
+    color: #b8860b;
+    font-weight: bold;
+}
+
+/* Out of Stock Section */
+.out-of-stock-section {
+    margin-top: 40px;
+    padding: 30px;
+    background: rgba(220, 20, 60, 0.1);
+    border-radius: 12px;
+    border: 2px solid rgba(220, 20, 60, 0.3);
+}
+
+.out-of-stock-title {
+    font-size: 1.8rem;
+    color: #dc143c;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.out-of-stock-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.out-of-stock-item {
+    background: rgba(220, 20, 60, 0.2);
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid rgba(220, 20, 60, 0.4);
+    font-size: 1.1rem;
+    color: #ffcccb;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #b8860b;
+    font-size: 1.3rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 1.8rem;
+    }
+
+    .quantity-btn {
+        min-width: 30px;
+        height: 30px;
+        font-size: 0.8rem;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
