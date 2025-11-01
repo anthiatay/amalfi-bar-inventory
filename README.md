@@ -49,4 +49,6 @@ After restocking, the app even tracks what’s **Out of Stock** and lets you **r
 
 ---
 
-## Link --> ()
+## Link --> (https://amalfi-bar-inventory.vercel.app/)
+
+Created by Anthia 💖
